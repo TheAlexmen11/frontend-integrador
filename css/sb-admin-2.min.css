@@ -2939,13 +2939,13 @@ fieldset:disabled a.btn {
 
 .btn-light {
     color: #3a3b45;
-    background-color: #f8f9fc;
+    background-color: #ebecee;
     border-color: #f8f9fc
 }
 
 .btn-light:hover {
     color: #3a3b45;
-    background-color: #dde2f1;
+    background-color: #8c8c8c;
     border-color: #d4daed
 }
 
@@ -5313,8 +5313,8 @@ input[type=submit].btn-block {
 .page-item.active .page-link {
     z-index: 3;
     color: #fff;
-    background-color: #4e73df;
-    border-color: #4e73df
+    background-color: #00cbcc;
+    border-color: #00cbcc
 }
 
 .page-item.disabled .page-link {
@@ -11941,7 +11941,8 @@ a:focus {
 }
 
 .sidebar-dark .nav-item.active .nav-link {
-    background-color: #97f2ff;
+    border-color: #fff;
+    border-width: 3px;
 }
 /*
 .sidebar-dark .nav-item.active .nav-link i {
